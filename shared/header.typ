@@ -11,7 +11,6 @@
     if email != none and email != "" { link("mailto:" + email)[#email] },
     if linkedin != none and linkedin != "" { link(linkedin)[LinkedIn] },
     if github != none and github != "" { link(github)[GitHub] },
-    if website != none and website != "" { link(website)[uroboroseternalworld.com] },
   ).filter(item => item != none)
   let contact-items = (
     if data.location != none and data.location != "" { data.location },

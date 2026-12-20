@@ -33,19 +33,24 @@ fi
 compile_cv fullstack-en
 compile_cv fullstack-es
 
+compile_letter() {
+  local letter_data="$1"
+  local letter_name="$2"
+  typst compile --root . cover-letter/main.typ "dist/cover-letter-${letter_name}.pdf" \
+    --input "data=${letter_data}" \
+    --input "email=${CV_EMAIL}" \
+    --input "phone=${CV_PHONE}" \
+    --input "photo=${CV_PHOTO}"
+}
+
 if [[ $# -eq 1 ]]; then
   letter_data="$1"
   letter_name="$(basename "$letter_data" .yaml)"
   if [[ "$letter_data" == cover-letter/* ]]; then
     letter_data="${letter_data#cover-letter/}"
   fi
+  compile_letter "$letter_data" "$letter_name"
 else
-  letter_data="data/base-en.yaml"
-  letter_name="base-en"
+  compile_letter "data/base-en.yaml" "base-en"
+  compile_letter "data/base-es.yaml" "base-es"
 fi
-
-typst compile --root . cover-letter/main.typ "dist/cover-letter-${letter_name}.pdf" \
-  --input "data=${letter_data}" \
-  --input "email=${CV_EMAIL}" \
-  --input "phone=${CV_PHONE}" \
-  --input "photo=${CV_PHOTO}"

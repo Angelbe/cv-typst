@@ -12,7 +12,7 @@
       let footer-label = if data.lang == "es" {
         [Generado con Typst y GitHub Actions · #link("https://github.com/Angelbe/cv-typst")[Ver código fuente]]
       } else {
-        [Built with Typst & GitHub Actions · #link("https://github.com/Angelbe/cv-typst")[View source]]
+        [CV Built with Typst & GitHub Actions · #link("https://github.com/Angelbe/cv-typst")[View source]]
       }
       grid(
         columns: (1fr, auto),

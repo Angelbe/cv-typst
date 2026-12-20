@@ -5,19 +5,25 @@ Repositorio Typst para mantener un CV y cartas de presentación en inglés y esp
 ## Estructura
 
 - `cv/data/`: variantes públicas del CV en inglés y español.
-- `cover-letter/data/`: carta base genérica.
+- `cover-letter/data/`: cartas base en inglés y español.
 - `cover-letter/custom/`: cartas personalizadas locales; no se versionan.
+- `shared/profile.yaml`: fuente única de datos personales comunes y metadatos del perfil.
 - `shared/`: tokens visuales y cabecera reutilizable.
 - `dist/`: PDFs generados; no se versionan.
 
 ## Compilación
 
-Requiere Typst instalado. Copia `.env.example` a `.env` y añade los datos de contacto privados si quieres incluirlos. La foto es opcional; establece `CV_PHOTO` a la ruta de una imagen accesible desde la raíz Typst. También se pueden inyectar estos valores directamente con `--input`.
+Requiere Typst instalado y tener un .env con los valores que se quiera poner con estas variables (opcionales).
+`CV_EMAIL=ejemplo@gmail.com`
+`CV_PHONE=+34 123 354 987`
+`CV_PHOTO=ruta de la imágen`
 
 ```sh
 ./build.sh
 ./build.sh cover-letter/custom/company.yaml
 ```
+
+Sin argumentos, el script compila ambos CVs y las dos cartas base. Con una ruta YAML, compila ambos CVs y solo esa carta.
 
 Para compilar una variante concreta del CV:
 
@@ -26,4 +32,4 @@ typst compile --root . cv/main.typ dist/test-en.pdf --input variant=fullstack-en
 typst compile --root . cv/main.typ dist/test-es.pdf --input variant=fullstack-es
 ```
 
-La integración continua compila las dos variantes de CV en cada push a `main` y publica los PDFs como artifacts. Las variables `CV_EMAIL`, `CV_PHONE` y `CV_PHOTO` son opcionales.
+La integración continua compila las dos variantes de CV en cada push a `main` y publica los PDFs como artifacts.

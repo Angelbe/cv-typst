@@ -1,14 +1,9 @@
 lang: en
-name: Your Name
-role: Full-Stack Software Engineer
-location: City, Country
-linkedin: ""
-github: ""
-date: "20 December 2026"
-recipient: "Hiring Manager"
-company: "Company Name"
-greeting: "Dear Hiring Manager,"
+subject: "Fullstack Software Engineer Application"
+greeting: "Hello,"
 body:
-  - "I am writing to express my interest in a software engineering opportunity at your organization. My experience building reliable web applications has prepared me to contribute to collaborative product teams."
-  - "I value clear communication, thoughtful engineering, and continuous learning. I would welcome the opportunity to discuss how my skills could support your team's goals."
-closing: "Sincerely,"
+  - "Before writing code, one of the experiences that shaped me most was joining a chess club during my student years. Beyond studying openings and defenses for tournaments, it taught me how to make fast decisions under the clock, stay calm when a position gets messy, and, above all, understand what it means to truly belong to a group. Years later, spending six months living in Japan reinforced that same curiosity and adaptability, pushing me to step outside my comfort zone and connect with a culture I had admired since childhood."
+  - "I bring that same mindset to my work as a Software Engineer, with over 5 years of experience across React, TypeScript, Next.js, and modern web architecture. The project I am still proudest of was a nationwide train-tracking application in Spain: when I joined, the previous team had left, there was no documentation, the client was three months behind schedule, and the codebase was trapped in monolithic files of over 1,000 lines. Working side by side with a teammate, we refactored the system into modular, reusable components while shipping new features, rebuilt the client's trust through weekly alignment meetings, and delivered on time."
+  - "What I look for in a team today is that same sense of belonging I first felt at the chess club. As engineers, we are all in the same boat. Rowing in the same direction matters. I enjoy environments where you step in to help a teammate who is stuck, and where you know that if you raise your hand, someone will have your back too. Rather than speaking about myself here, I prefer to let the recommendations from former colleagues on my LinkedIn profile speak for how I work."
+  - "I am based in Barcelona and open to remote or hybrid collaboration. Thank you for taking the time to read this. If you think my background and way of working could be a good fit for your team, I would be glad to talk."
+closing: "Best regards,"

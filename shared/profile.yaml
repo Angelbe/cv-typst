@@ -1,0 +1,25 @@
+common:
+  name: "Ángel Bernardo Lupiáñez"
+  linkedin: "https://www.linkedin.com/in/angelbernardolupi%C3%A1%C3%B1ez/"
+  github: "https://github.com/Angelbe"
+  repo: "https://github.com/Angelbe/cv-typst"
+en:
+  role: "Fullstack Software Engineer | React, TypeScript, Next.js & Node.js"
+  roleShort: "Fullstack Software Engineer"
+  roleStack: "React · TypeScript · Next.js · Node.js"
+  location: "Barcelona, Spain"
+  highlights:
+    - "5+ years in React & TypeScript"
+    - "Data-heavy UIs (1.5M+ records)"
+    - "Next.js, Node.js & CI/CD"
+    - "Barcelona · Remote / Hybrid"
+es:
+  role: "Ingeniero de software fullstack | React, TypeScript, Next.js y Node.js"
+  roleShort: "Ingeniero de Software Fullstack"
+  roleStack: "React · TypeScript · Next.js · Node.js"
+  location: "Barcelona, España"
+  highlights:
+    - "5+ años en React y TypeScript"
+    - "Interfaces de datos (1,5M+ registros)"
+    - "Next.js, Node.js y CI/CD"
+    - "Barcelona · Remoto / Híbrido"

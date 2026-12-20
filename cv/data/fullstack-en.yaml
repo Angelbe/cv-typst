@@ -1,10 +1,4 @@
 lang: en
-name: Ángel Bernardo Lupiáñez
-role: "Fullstack Software Engineer | React, TypeScript, Next.js & Node.js"
-location: Barcelona, Spain
-linkedin: "https://www.linkedin.com/in/angelbernardolupi%C3%A1%C3%B1ez/"
-github: "https://github.com/Angelbe"
-website: "https://uroboroseternalworld.com"
 summary: "Software Engineer with 5+ years of experience building and modernizing production web applications across the React, TypeScript, and Next.js ecosystem. Experienced in frontend architecture, microfrontends, complex data-driven interfaces, and fullstack serverless delivery. Proven ability to take technical ownership, refactor legacy systems, and build automated CI/CD workflows with maintainable code."
 experience:
   - title: Fullstack Engineer

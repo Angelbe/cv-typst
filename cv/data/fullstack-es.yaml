@@ -1,10 +1,4 @@
 lang: es
-name: Ángel Bernardo Lupiáñez
-role: "Ingeniero de software fullstack | React, TypeScript, Next.js y Node.js"
-location: Barcelona, España
-linkedin: "https://www.linkedin.com/in/angelbernardolupi%C3%A1%C3%B1ez/"
-github: "https://github.com/Angelbe"
-website: "https://uroboroseternalworld.com"
 summary: "Ingeniero de software con más de 5 años de experiencia desarrollando y modernizando aplicaciones web en producción dentro del ecosistema React, TypeScript y Next.js. Especializado en arquitectura frontend, microfrontends, interfaces complejas basadas en datos y desarrollo fullstack serverless. Experiencia asumiendo responsabilidad técnica, modernizando sistemas heredados y creando flujos CI/CD automatizados con código mantenible."
 experience:
   - title: Ingeniero fullstack
@@ -28,7 +22,7 @@ experience:
     location: "Valencia / Remoto, España"
     dates: "01/2023 – 05/2024"
     highlights:
-      - "Desarrollé tablas de datos interactivas —con más de 30 columnas personalizables, alertas por umbral y filtros avanzados— para una plataforma municipal de infraestructuras hídricas, mantenimiento e inventario, capaz de gestionar hasta 1,5 millones de registros con actualizaciones casi en tiempo real de métricas críticas y visibilidad basada en roles."
+      - "Desarrollé tablas de datos interactivas, con más de 30 columnas personalizables, alertas por umbral y filtros avanzados, para una plataforma municipal de infraestructuras hídricas, mantenimiento e inventario, capaz de gestionar hasta 1,5 millones de registros con actualizaciones casi en tiempo real de métricas críticas y visibilidad basada en roles."
       - "Optimicé el rendimiento de una aplicación monolítica mediante carga de datos bajo demanda, servicios REST API, caché en cliente con TanStack Query, gestión global del estado con Redux y hooks personalizados reutilizables."
       - "Migré módulos heredados de HTML, SASS y JavaScript a React y TypeScript, desarrollando capas de servicios con validación, integraciones de datos entre aplicaciones y despliegues CI/CD en Azure."
       - "Acompañé a desarrolladores junior mediante una colaboración universitaria y asumí temporalmente el rol de responsable técnico, coordinándome con project managers y diseñadores UI/UX para definir tareas y unificar criterios de interfaz."
@@ -53,7 +47,7 @@ experience:
     location: "Barcelona, España"
     dates: "06/2019 – 02/2020"
     highlights:
-      - "Refactoricé una aplicación nacional de seguimiento ferroviario, pasando de tres archivos monolíticos —con más de 1.000 líneas cada uno de HTML, CSS y JavaScript mezclados— a una arquitectura modular en React con Hooks, mientras desarrollaba en paralelo nuevas funcionalidades para el cliente."
+      - "Refactoricé una aplicación nacional de seguimiento ferroviario, pasando de tres archivos monolíticos, con más de 1.000 líneas cada uno de HTML, CSS y JavaScript mezclados, a una arquitectura modular en React con Hooks, mientras desarrollaba en paralelo nuevas funcionalidades para el cliente."
       - "Introduje pruebas automatizadas con Jest para validar la funcionalidad principal e incorporé a dos desarrolladores a las buenas prácticas de React, ampliando las capacidades frontend del equipo."
       - "Dirigí reuniones semanales de coordinación técnica con el cliente, recogí requisitos, recuperé un retraso de entrega de tres meses y entregué la aplicación según lo previsto."
   - title: Ingeniero frontend junior
@@ -61,7 +55,7 @@ experience:
     location: "Barcelona, España"
     dates: "04/2018 – 06/2019"
     highlights:
-      - "Desarrollé una biblioteca reutilizable de componentes UI en React —botones, modales, carruseles y ventanas emergentes— con Storybook, Styled Components y Neutrino, integrada en el motor principal de reservas."
+      - "Desarrollé una biblioteca reutilizable de componentes UI en React, botones, modales, carruseles y ventanas emergentes, con Storybook, Styled Components y Neutrino, integrada en el motor principal de reservas."
       - "Implementé estilos específicos para hoteles, servicios de obtención de datos del servidor y validaciones del flujo de reservas, además de realizar despliegues rutinarios de producción mediante AWS CLI."
 skills:
   - category: Frontend
