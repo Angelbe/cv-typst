@@ -22,7 +22,7 @@
   v(1em)
   par[#data.greeting]
   for paragraph in data.body [
-    par[#paragraph]
+    #par[#paragraph]
   ]
   par[#data.closing]
   par[#data.name]

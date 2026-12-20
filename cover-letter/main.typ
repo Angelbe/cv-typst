@@ -5,6 +5,7 @@
 #let contact = (
   email: sys.inputs.at("email", default: none),
   phone: sys.inputs.at("phone", default: none),
+  photo: sys.inputs.at("photo", default: none),
 )
 
 #cover-letter(data, contact: contact)

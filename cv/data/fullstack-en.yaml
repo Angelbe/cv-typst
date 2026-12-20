@@ -1,35 +1,136 @@
 lang: en
-name: Your Name
-role: Full-Stack Software Engineer
-location: City, Country
-linkedin: ""
-github: ""
-summary: "Software engineer with experience designing and delivering reliable web applications. Focused on maintainable code, collaboration, and measurable user outcomes."
+name: Ángel Bernardo Lupiáñez
+role: "Fullstack Software Engineer | React, TypeScript, Next.js & Node.js"
+location: Barcelona, Spain
+linkedin: "https://www.linkedin.com/in/angelbernardolupi%C3%A1%C3%B1ez/"
+github: "https://github.com/Angelbe"
+website: "https://uroboroseternalworld.com"
+summary: "Software Engineer with 5+ years of experience building and modernizing production web applications across the React, TypeScript, and Next.js ecosystem. Experienced in frontend architecture, microfrontends, complex data-driven interfaces, and fullstack serverless delivery. Proven ability to take technical ownership, refactor legacy systems, and build automated CI/CD workflows with maintainable code."
 experience:
-  - title: Software Engineer
-    company: Example Technology
-    location: Remote
-    dates: "2022–Present"
+  - title: Fullstack Engineer
+    company: Uroboros
+    location: "Barcelona, Spain"
+    dates: "12/2025 – Present"
     highlights:
-      - "Built and maintained accessible web features across frontend and backend services."
-      - "Collaborated with product and engineering teams to improve delivery and reliability."
-  - title: Junior Developer
-    company: Sample Studio
-    location: City, Country
-    dates: "2020–2022"
+      - "Architected and deployed the production web platform (uroboroseternalworld.com) using Next.js 16 (App Router), React 19, TypeScript, and Vercel, prioritizing React Server Components (RSC) and Static Site Generation (SSG) for SEO and zero-cost serverless scalability."
+      - "Built serverless backend flows with Next.js Server Actions, server-side validation, environment-secured credentials, and Buttondown REST API integration for GDPR-compliant newsletter subscriptions, alongside a Node.js (fs/promises) MDX content engine with build-time slug validation and dynamic Open Graph metadata."
+      - "Engineered advanced frontend architecture featuring a multi-theme React Context system, interactive HTML5 Canvas 2D particle engines, a ResizeObserver-based priority navigation hook, and a single-source-of-truth breakpoint pipeline syncing JSON tokens across PostCSS and TypeScript."
+      - "Designed a modular Typst monorepo (Docs-as-Code) with centralized Design Tokens, a Storybook-style visual testing catalog (Workshop), and an automated GitHub Actions CI/CD matrix pipeline deploying artifacts to Google Drive via rclone, governed by AGENTS.md standards for AI-assisted workflows."
+  - title: Senior Frontend Engineer
+    company: Weecover
+    location: "Barcelona, Spain"
+    dates: "08/2025 – 11/2025"
     highlights:
-      - "Implemented and tested application components using established team standards."
+      - "Developed adaptable multi-step insurance contracting flows within a React micro-frontend gateway, handling dynamic data schemas and legal requirements across multiple insurers using React Hook Form, Zustand, and TanStack Query."
+      - "Resolved cross-step state synchronization bugs, built reusable UI components across the platform with Tailwind, and broke down large server payloads into smaller incremental data chunks to improve runtime performance."
+  - title: Senior Frontend Engineer
+    company: Idrica
+    location: "Valencia / Remote, Spain"
+    dates: "01/2023 – 05/2024"
+    highlights:
+      - "Engineered interactive data tables (30+ user-customizable columns, threshold alerts, and advanced filtering) for a municipal water infrastructure, maintenance, and inventory platform handling datasets of up to 1.5 million records with near real-time updates for critical metrics and role-based visibility."
+      - "Optimized performance within a monolithic application through on-demand data fetching, REST API services, client-side caching with TanStack Query, Redux for global state management, and reusable custom hooks."
+      - "Migrated legacy HTML, SASS, and JavaScript modules into React and TypeScript, developing validated service layers, cross-application data integrations, and Azure CI/CD deployments."
+      - "Mentored incoming junior developers through a university partnership and stepped in as acting Technical Lead, collaborating with project managers and UI/UX designers to define tasks and align interface standards."
+  - title: Frontend Engineer
+    company: Sunhero
+    location: "Barcelona / Remote, Spain"
+    dates: "05/2022 – 11/2022"
+    highlights:
+      - "Developed an internal React and TypeScript web application for solar installation pricing, legal compliance validation, and invoice generation, using React Query and Tailwind to manage complex multi-step forms and API data flows."
+      - "Implemented end-to-end automated testing with Cypress covering the full estimation and invoicing workflow to ensure release stability."
+      - "Acted as frontend technical lead, maintaining existing AWS CI/CD pipelines and production deployments, and designed a 10-step incremental technical assessment mirroring real workflows to evaluate incoming developers."
+  - title: Frontend Engineer
+    company: Isdin
+    location: "Barcelona, Spain"
+    dates: "05/2020 – 06/2021"
+    highlights:
+      - "Developed and maintained inventory display, shopping cart, and checkout flows for a multinational React, TypeScript, and Next.js e-commerce platform across European and US markets, ensuring accurate rendering of product data, pricing, and discounts."
+      - "Rapidly ramped up on Salesforce from scratch, configuring product catalogs within two weeks to align backend business data with frontend storefront requirements."
+      - "Resolved cross-browser compatibility issues, mobile Safari layout defects, and edge-case configuration conflicts across purchase flows to maintain production stability."
+  - title: Frontend Engineer
+    company: Oasys
+    location: "Barcelona, Spain"
+    dates: "06/2019 – 02/2020"
+    highlights:
+      - "Refactored a nationwide train-tracking web application from three monolithic files (1,000+ lines each of mixed HTML, CSS, and JavaScript) into a modular React architecture using Hooks, while delivering new client features in parallel."
+      - "Introduced automated testing with Jest to validate core functionality and onboarded two developers onto React best practices, expanding internal frontend capabilities."
+      - "Led weekly technical alignment meetings with the client to gather requirements, recover a 3-month delivery backlog, and ship the application on schedule."
+  - title: Junior Frontend Engineer
+    company: Witbooking
+    location: "Barcelona, Spain"
+    dates: "04/2018 – 06/2019"
+    highlights:
+      - "Developed a reusable React UI component library (buttons, modals, carousels, and popups) using Storybook, Styled Components, and Neutrino, integrated into the core booking engine."
+      - "Implemented hotel-specific styling, server data-fetching services, and booking flow validation logic, while executing routine production deployments via AWS CLI."
 skills:
-  - TypeScript
-  - JavaScript
-  - Python
-  - HTML and CSS
-  - REST APIs
-  - SQL
+  - category: Frontend
+    items:
+      - React
+      - TypeScript
+      - JavaScript
+      - Next.js (App Router, RSC)
+      - HTML5
+      - CSS3
+  - category: Backend & Serverless
+    items:
+      - Node.js
+      - Next.js Server Actions
+      - REST APIs
+      - GraphQL
+      - MDX
+      - Serverless / JAMstack
+  - category: State & Data
+    items:
+      - Redux
+      - Zustand
+      - TanStack Query
+      - React Hook Form
+  - category: Architecture
+    items:
+      - Microfrontends
+      - Design Systems
+      - Component Libraries
+      - Frontend Modernization
+      - Performance Optimization
+  - category: UI & Styling
+    items:
+      - Tailwind CSS
+      - CSS Modules
+      - Styled Components
+      - PostCSS
+      - Sass
+      - Storybook
+  - category: Testing & Delivery
+    items:
+      - Jest
+      - Cypress
+      - Git
+      - GitHub Actions
+      - CI/CD
+      - Vercel
+      - AWS
+      - Azure
+      - AI-Assisted Workflows (AGENTS.md)
+  - category: Additional
+    items:
+      - C# (Unity)
+      - Typst (Docs-as-Code)
 languages:
-  - "English (professional)"
-  - "Spanish (professional)"
+  - Spanish (Native)
+  - Catalan (Native)
+  - English (Professional Working Proficiency)
+  - Japanese (JLPT N4)
 education:
-  - degree: "BSc in Computer Science"
-    institution: Example University
-    dates: "2016–2020"
+  - degree: Web Development Specialization Program
+    institution: Netmind Next Generation
+    location: "Barcelona, Spain"
+    dates: "2017 – 2018"
+  - degree: Higher Technician in Automation and Industrial Robotics
+    institution: Escola del Treball
+    location: "Barcelona, Spain"
+    dates: "2015 – 2017"
+  - degree: Technological Baccalaureate
+    institution: Institut Galileo Galilei
+    location: "Barcelona, Spain"
+    dates: "2011 – 2015"

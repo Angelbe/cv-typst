@@ -13,6 +13,7 @@ fi
 
 CV_EMAIL="${CV_EMAIL:-}"
 CV_PHONE="${CV_PHONE:-}"
+CV_PHOTO="${CV_PHOTO:-}"
 mkdir -p dist
 
 compile_cv() {
@@ -20,7 +21,8 @@ compile_cv() {
   typst compile --root . cv/main.typ "dist/cv-${variant}.pdf" \
     --input "variant=${variant}" \
     --input "email=${CV_EMAIL}" \
-    --input "phone=${CV_PHONE}"
+    --input "phone=${CV_PHONE}" \
+    --input "photo=${CV_PHOTO}"
 }
 
 if [[ $# -gt 1 ]]; then
@@ -45,4 +47,5 @@ fi
 typst compile --root . cover-letter/main.typ "dist/cover-letter-${letter_name}.pdf" \
   --input "data=${letter_data}" \
   --input "email=${CV_EMAIL}" \
-  --input "phone=${CV_PHONE}"
+  --input "phone=${CV_PHONE}" \
+  --input "photo=${CV_PHOTO}"

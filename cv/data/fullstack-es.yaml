@@ -1,35 +1,136 @@
 lang: es
-name: Tu Nombre
-role: Ingeniero/a de software full-stack
-location: Ciudad, País
-linkedin: ""
-github: ""
-summary: "Profesional del software con experiencia en el diseño y desarrollo de aplicaciones web fiables. Enfoque en código mantenible, colaboración y resultados para las personas usuarias."
+name: Ángel Bernardo Lupiáñez
+role: "Ingeniero de software fullstack | React, TypeScript, Next.js y Node.js"
+location: Barcelona, España
+linkedin: "https://www.linkedin.com/in/angelbernardolupi%C3%A1%C3%B1ez/"
+github: "https://github.com/Angelbe"
+website: "https://uroboroseternalworld.com"
+summary: "Ingeniero de software con más de 5 años de experiencia desarrollando y modernizando aplicaciones web en producción dentro del ecosistema React, TypeScript y Next.js. Especializado en arquitectura frontend, microfrontends, interfaces complejas basadas en datos y desarrollo fullstack serverless. Experiencia asumiendo responsabilidad técnica, modernizando sistemas heredados y creando flujos CI/CD automatizados con código mantenible."
 experience:
-  - title: Ingeniero/a de software
-    company: Empresa de ejemplo
-    location: Remoto
-    dates: "2022–Actualidad"
+  - title: Ingeniero fullstack
+    company: Uroboros
+    location: "Barcelona, España"
+    dates: "12/2025 – Actualidad"
     highlights:
-      - "Desarrollo y mantenimiento de funcionalidades web accesibles en servicios frontend y backend."
-      - "Colaboración con equipos de producto e ingeniería para mejorar la entrega y la fiabilidad."
-  - title: Desarrollador/a junior
-    company: Estudio de ejemplo
-    location: Ciudad, País
-    dates: "2020–2022"
+      - "Diseñé la arquitectura y desplegué la plataforma web en producción (uroboroseternalworld.com) con Next.js 16 (App Router), React 19, TypeScript y Vercel, priorizando React Server Components (RSC) y Static Site Generation (SSG) para SEO y escalabilidad serverless sin costes de servidor."
+      - "Desarrollé flujos backend serverless con Next.js Server Actions, validación en servidor, credenciales protegidas mediante variables de entorno e integración con la API REST de Buttondown para suscripciones a newsletter conformes con el RGPD; también creé un motor de contenido MDX en Node.js (fs/promises), con validación de slugs durante la compilación y metadatos Open Graph dinámicos."
+      - "Implementé una arquitectura frontend avanzada con un sistema multitema basado en React Context, motores interactivos de partículas en HTML5 Canvas 2D, un hook de navegación prioritaria basado en ResizeObserver y un flujo de breakpoints con fuente única de verdad que sincroniza tokens JSON entre PostCSS y TypeScript."
+      - "Diseñé un monorepo modular en Typst (Docs-as-Code), con Design Tokens centralizados, un catálogo de pruebas visuales al estilo Storybook (Workshop) y un pipeline CI/CD matricial de GitHub Actions que despliega artifacts en Google Drive mediante rclone, siguiendo los estándares de AGENTS.md para flujos de trabajo asistidos por IA."
+  - title: Ingeniero frontend sénior
+    company: Weecover
+    location: "Barcelona, España"
+    dates: "08/2025 – 11/2025"
     highlights:
-      - "Implementación y pruebas de componentes siguiendo los estándares del equipo."
+      - "Desarrollé flujos adaptables de contratación de seguros con varios pasos dentro de un gateway de microfrontends React, gestionando esquemas de datos dinámicos y requisitos legales de distintas aseguradoras con React Hook Form, Zustand y TanStack Query."
+      - "Corregí problemas de sincronización de estado entre pasos, creé componentes UI reutilizables para la plataforma con Tailwind y dividí grandes respuestas del servidor en fragmentos incrementales para mejorar el rendimiento en ejecución."
+  - title: Ingeniero frontend sénior
+    company: Idrica
+    location: "Valencia / Remoto, España"
+    dates: "01/2023 – 05/2024"
+    highlights:
+      - "Desarrollé tablas de datos interactivas —con más de 30 columnas personalizables, alertas por umbral y filtros avanzados— para una plataforma municipal de infraestructuras hídricas, mantenimiento e inventario, capaz de gestionar hasta 1,5 millones de registros con actualizaciones casi en tiempo real de métricas críticas y visibilidad basada en roles."
+      - "Optimicé el rendimiento de una aplicación monolítica mediante carga de datos bajo demanda, servicios REST API, caché en cliente con TanStack Query, gestión global del estado con Redux y hooks personalizados reutilizables."
+      - "Migré módulos heredados de HTML, SASS y JavaScript a React y TypeScript, desarrollando capas de servicios con validación, integraciones de datos entre aplicaciones y despliegues CI/CD en Azure."
+      - "Acompañé a desarrolladores junior mediante una colaboración universitaria y asumí temporalmente el rol de responsable técnico, coordinándome con project managers y diseñadores UI/UX para definir tareas y unificar criterios de interfaz."
+  - title: Ingeniero frontend
+    company: Sunhero
+    location: "Barcelona / Remoto, España"
+    dates: "05/2022 – 11/2022"
+    highlights:
+      - "Desarrollé una aplicación web interna con React y TypeScript para calcular precios de instalaciones solares, validar requisitos legales y generar facturas; utilicé React Query y Tailwind para gestionar formularios complejos de varios pasos y flujos de datos de API."
+      - "Implementé pruebas automatizadas end-to-end con Cypress para cubrir el flujo completo de presupuestos y facturación y garantizar la estabilidad de las versiones."
+      - "Ejercí como responsable técnico frontend, manteniendo los pipelines CI/CD y despliegues de producción existentes en AWS, y diseñé una evaluación técnica incremental de 10 pasos basada en flujos reales para evaluar a nuevos desarrolladores."
+  - title: Ingeniero frontend
+    company: Isdin
+    location: "Barcelona, España"
+    dates: "05/2020 – 06/2021"
+    highlights:
+      - "Desarrollé y mantuve la visualización de inventario y los flujos de carrito y checkout de una plataforma de comercio electrónico multinacional con React, TypeScript y Next.js, desplegada en mercados europeos y estadounidenses y con representación precisa de productos, precios y descuentos."
+      - "Aprendí Salesforce desde cero y configuré catálogos de productos en dos semanas para alinear los datos de negocio del backend con los requisitos del storefront frontend."
+      - "Solucioné problemas de compatibilidad entre navegadores, defectos de maquetación en Safari móvil y conflictos de configuración en casos límite para mantener estables los flujos de compra en producción."
+  - title: Ingeniero frontend
+    company: Oasys
+    location: "Barcelona, España"
+    dates: "06/2019 – 02/2020"
+    highlights:
+      - "Refactoricé una aplicación nacional de seguimiento ferroviario, pasando de tres archivos monolíticos —con más de 1.000 líneas cada uno de HTML, CSS y JavaScript mezclados— a una arquitectura modular en React con Hooks, mientras desarrollaba en paralelo nuevas funcionalidades para el cliente."
+      - "Introduje pruebas automatizadas con Jest para validar la funcionalidad principal e incorporé a dos desarrolladores a las buenas prácticas de React, ampliando las capacidades frontend del equipo."
+      - "Dirigí reuniones semanales de coordinación técnica con el cliente, recogí requisitos, recuperé un retraso de entrega de tres meses y entregué la aplicación según lo previsto."
+  - title: Ingeniero frontend junior
+    company: Witbooking
+    location: "Barcelona, España"
+    dates: "04/2018 – 06/2019"
+    highlights:
+      - "Desarrollé una biblioteca reutilizable de componentes UI en React —botones, modales, carruseles y ventanas emergentes— con Storybook, Styled Components y Neutrino, integrada en el motor principal de reservas."
+      - "Implementé estilos específicos para hoteles, servicios de obtención de datos del servidor y validaciones del flujo de reservas, además de realizar despliegues rutinarios de producción mediante AWS CLI."
 skills:
-  - TypeScript
-  - JavaScript
-  - Python
-  - HTML y CSS
-  - API REST
-  - SQL
+  - category: Frontend
+    items:
+      - React
+      - TypeScript
+      - JavaScript
+      - Next.js (App Router, RSC)
+      - HTML5
+      - CSS3
+  - category: Backend y Serverless
+    items:
+      - Node.js
+      - Next.js Server Actions
+      - REST APIs
+      - GraphQL
+      - MDX
+      - Serverless / JAMstack
+  - category: Estado y datos
+    items:
+      - Redux
+      - Zustand
+      - TanStack Query
+      - React Hook Form
+  - category: Arquitectura
+    items:
+      - Microfrontends
+      - Design Systems
+      - Bibliotecas de componentes
+      - Modernización frontend
+      - Optimización del rendimiento
+  - category: UI y estilos
+    items:
+      - Tailwind CSS
+      - CSS Modules
+      - Styled Components
+      - PostCSS
+      - Sass
+      - Storybook
+  - category: Pruebas y entrega
+    items:
+      - Jest
+      - Cypress
+      - Git
+      - GitHub Actions
+      - CI/CD
+      - Vercel
+      - AWS
+      - Azure
+      - Flujos de trabajo asistidos por IA (AGENTS.md)
+  - category: Adicional
+    items:
+      - C# (Unity)
+      - Typst (Docs-as-Code)
 languages:
-  - "Inglés (profesional)"
-  - "Español (profesional)"
+  - Español (nativo)
+  - Catalán (nativo)
+  - Inglés (competencia profesional)
+  - Japonés (JLPT N4)
 education:
-  - degree: "Grado en Ingeniería Informática"
-    institution: Universidad de ejemplo
-    dates: "2016–2020"
+  - degree: Programa de especialización en desarrollo web
+    institution: Netmind Next Generation
+    location: "Barcelona, España"
+    dates: "2017 – 2018"
+  - degree: Técnico Superior en Automatización y Robótica Industrial
+    institution: Escola del Treball
+    location: "Barcelona, España"
+    dates: "2015 – 2017"
+  - degree: Bachillerato tecnológico
+    institution: Institut Galileo Galilei
+    location: "Barcelona, España"
+    dates: "2011 – 2015"

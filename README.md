@@ -4,7 +4,7 @@ Repositorio Typst para mantener un CV y cartas de presentación en inglés y esp
 
 ## Estructura
 
-- `cv/data/`: variantes públicas de ejemplo del CV.
+- `cv/data/`: variantes públicas del CV en inglés y español.
 - `cover-letter/data/`: carta base genérica.
 - `cover-letter/custom/`: cartas personalizadas locales; no se versionan.
 - `shared/`: tokens visuales y cabecera reutilizable.
@@ -12,7 +12,7 @@ Repositorio Typst para mantener un CV y cartas de presentación en inglés y esp
 
 ## Compilación
 
-Requiere Typst instalado. Copia `.env.example` a `.env` y añade los datos de contacto privados si quieres incluirlos. También se pueden inyectar directamente con `--input`.
+Requiere Typst instalado. Copia `.env.example` a `.env` y añade los datos de contacto privados si quieres incluirlos. La foto es opcional; establece `CV_PHOTO` a la ruta de una imagen accesible desde la raíz Typst. También se pueden inyectar estos valores directamente con `--input`.
 
 ```sh
 ./build.sh
@@ -26,4 +26,4 @@ typst compile --root . cv/main.typ dist/test-en.pdf --input variant=fullstack-en
 typst compile --root . cv/main.typ dist/test-es.pdf --input variant=fullstack-es
 ```
 
-La integración continua compila las dos variantes de CV en cada push a `main` y publica los PDFs como artifacts. Las variables `CV_EMAIL` y `CV_PHONE` son opcionales.
+La integración continua compila las dos variantes de CV en cada push a `main` y publica los PDFs como artifacts. Las variables `CV_EMAIL`, `CV_PHONE` y `CV_PHOTO` son opcionales.

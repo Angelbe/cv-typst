@@ -22,6 +22,7 @@ jobs:
     env:
       CV_EMAIL: ${{ secrets.CV_EMAIL }}
       CV_PHONE: ${{ secrets.CV_PHONE }}
+      CV_PHOTO: ${{ secrets.CV_PHOTO }}
     steps:
       - uses: actions/checkout@v4
       - uses: typst-community/setup-typst@v4
@@ -31,7 +32,8 @@ jobs:
           typst compile --root . cv/main.typ "dist/cv-${{ matrix.variant }}.pdf" \
             --input "variant=${{ matrix.variant }}" \
             --input "email=${CV_EMAIL}" \
-            --input "phone=${CV_PHONE}"
+            --input "phone=${CV_PHONE}" \
+            --input "photo=${CV_PHOTO}"
       - uses: actions/upload-artifact@v4
         with:
           name: cv-${{ matrix.variant }}

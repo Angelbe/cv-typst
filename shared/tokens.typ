@@ -1,16 +1,19 @@
 #let tokens = (
   colors: (
-    accent: rgb("#1e40af"),
+    accent: rgb("#1e3a8a"),
     text: rgb("#1f2937"),
-    secondary: rgb("#4b5563"),
-    border: rgb("#d1d5db"),
+    secondary: rgb("#475569"),
+    surface: rgb("#f8fafc"),
+    border: rgb("#e2e8f0"),
   ),
-  font: ("Inter", "Liberation Sans", "Helvetica"),
+  font: ("Inter", "IBM Plex Sans", "Liberation Sans", "DejaVu Sans"),
   sizes: (
-    body: 9pt,
-    small: 8pt,
-    heading: 11pt,
-    name: 21pt,
+    body: 9.5pt,
+    small: 8.6pt,
+    heading: 10pt,
+    name: 19pt,
+    role: 10.5pt,
+    photo: 2.6cm,
   ),
-  margins: (x: 1.5cm, y: 1.3cm),
+  margins: (x: 1.6cm, y: 1.4cm),
 )
