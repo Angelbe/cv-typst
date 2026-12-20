@@ -1,0 +1,8 @@
+*.pdf
+dist/
+.env
+cover-letter/custom/
+.tinymist/
+.DS_Store
+Thumbs.db
+repomix-output.*

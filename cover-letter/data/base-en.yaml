@@ -1,0 +1,14 @@
+lang: en
+name: Your Name
+role: Full-Stack Software Engineer
+location: City, Country
+linkedin: ""
+github: ""
+date: "20 December 2026"
+recipient: "Hiring Manager"
+company: "Company Name"
+greeting: "Dear Hiring Manager,"
+body:
+  - "I am writing to express my interest in a software engineering opportunity at your organization. My experience building reliable web applications has prepared me to contribute to collaborative product teams."
+  - "I value clear communication, thoughtful engineering, and continuous learning. I would welcome the opportunity to discuss how my skills could support your team's goals."
+closing: "Sincerely,"

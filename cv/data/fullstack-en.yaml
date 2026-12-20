@@ -1,0 +1,35 @@
+lang: en
+name: Your Name
+role: Full-Stack Software Engineer
+location: City, Country
+linkedin: ""
+github: ""
+summary: "Software engineer with experience designing and delivering reliable web applications. Focused on maintainable code, collaboration, and measurable user outcomes."
+experience:
+  - title: Software Engineer
+    company: Example Technology
+    location: Remote
+    dates: "2022–Present"
+    highlights:
+      - "Built and maintained accessible web features across frontend and backend services."
+      - "Collaborated with product and engineering teams to improve delivery and reliability."
+  - title: Junior Developer
+    company: Sample Studio
+    location: City, Country
+    dates: "2020–2022"
+    highlights:
+      - "Implemented and tested application components using established team standards."
+skills:
+  - TypeScript
+  - JavaScript
+  - Python
+  - HTML and CSS
+  - REST APIs
+  - SQL
+languages:
+  - "English (professional)"
+  - "Spanish (professional)"
+education:
+  - degree: "BSc in Computer Science"
+    institution: Example University
+    dates: "2016–2020"

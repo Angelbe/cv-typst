@@ -1,0 +1,38 @@
+name: Build documents
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "**.md"
+      - ".gitignore"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        variant:
+          - fullstack-en
+          - fullstack-es
+    env:
+      CV_EMAIL: ${{ secrets.CV_EMAIL }}
+      CV_PHONE: ${{ secrets.CV_PHONE }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: typst-community/setup-typst@v4
+      - name: Compile CV
+        run: |
+          mkdir -p dist
+          typst compile --root . cv/main.typ "dist/cv-${{ matrix.variant }}.pdf" \
+            --input "variant=${{ matrix.variant }}" \
+            --input "email=${CV_EMAIL}" \
+            --input "phone=${CV_PHONE}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cv-${{ matrix.variant }}
+          path: dist/*.pdf

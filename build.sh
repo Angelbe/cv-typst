@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+cd "$ROOT_DIR"
+
+if [[ -f .env ]]; then
+  set -a
+  # shellcheck disable=SC1091
+  source .env
+  set +a
+fi
+
+CV_EMAIL="${CV_EMAIL:-}"
+CV_PHONE="${CV_PHONE:-}"
+mkdir -p dist
+
+compile_cv() {
+  local variant="$1"
+  typst compile --root . cv/main.typ "dist/cv-${variant}.pdf" \
+    --input "variant=${variant}" \
+    --input "email=${CV_EMAIL}" \
+    --input "phone=${CV_PHONE}"
+}
+
+if [[ $# -gt 1 ]]; then
+  printf 'Usage: %s [path/to/cover-letter.yaml]\n' "$0" >&2
+  exit 2
+fi
+
+compile_cv fullstack-en
+compile_cv fullstack-es
+
+if [[ $# -eq 1 ]]; then
+  letter_data="$1"
+  letter_name="$(basename "$letter_data" .yaml)"
+  if [[ "$letter_data" == cover-letter/* ]]; then
+    letter_data="${letter_data#cover-letter/}"
+  fi
+else
+  letter_data="data/base-en.yaml"
+  letter_name="base-en"
+fi
+
+typst compile --root . cover-letter/main.typ "dist/cover-letter-${letter_name}.pdf" \
+  --input "data=${letter_data}" \
+  --input "email=${CV_EMAIL}" \
+  --input "phone=${CV_PHONE}"

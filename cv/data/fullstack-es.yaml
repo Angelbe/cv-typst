@@ -1,0 +1,35 @@
+lang: es
+name: Tu Nombre
+role: Ingeniero/a de software full-stack
+location: Ciudad, País
+linkedin: ""
+github: ""
+summary: "Profesional del software con experiencia en el diseño y desarrollo de aplicaciones web fiables. Enfoque en código mantenible, colaboración y resultados para las personas usuarias."
+experience:
+  - title: Ingeniero/a de software
+    company: Empresa de ejemplo
+    location: Remoto
+    dates: "2022–Actualidad"
+    highlights:
+      - "Desarrollo y mantenimiento de funcionalidades web accesibles en servicios frontend y backend."
+      - "Colaboración con equipos de producto e ingeniería para mejorar la entrega y la fiabilidad."
+  - title: Desarrollador/a junior
+    company: Estudio de ejemplo
+    location: Ciudad, País
+    dates: "2020–2022"
+    highlights:
+      - "Implementación y pruebas de componentes siguiendo los estándares del equipo."
+skills:
+  - TypeScript
+  - JavaScript
+  - Python
+  - HTML y CSS
+  - API REST
+  - SQL
+languages:
+  - "Inglés (profesional)"
+  - "Español (profesional)"
+education:
+  - degree: "Grado en Ingeniería Informática"
+    institution: Universidad de ejemplo
+    dates: "2016–2020"
