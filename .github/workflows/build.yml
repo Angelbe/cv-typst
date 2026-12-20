@@ -7,6 +7,7 @@ on:
     paths-ignore:
       - "**.md"
       - ".gitignore"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -16,9 +17,11 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        variant:
-          - fullstack-en
-          - fullstack-es
+        include:
+          - lang: en
+            suffix: EN
+          - lang: es
+            suffix: ES
     env:
       CV_EMAIL: ${{ secrets.CV_EMAIL }}
       CV_PHONE: ${{ secrets.CV_PHONE }}
@@ -26,15 +29,30 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: typst-community/setup-typst@v4
-      - name: Compile CV
+
+      - name: Compile CV and Cover Letter
         run: |
           mkdir -p dist
-          typst compile --root . cv/main.typ "dist/cv-${{ matrix.variant }}.pdf" \
-            --input "variant=${{ matrix.variant }}" \
+          typst compile --root . cv/main.typ "dist/Angel_Bernardo_Fullstack_CV_${{ matrix.suffix }}.pdf" \
+            --input "variant=fullstack-${{ matrix.lang }}" \
             --input "email=${CV_EMAIL}" \
             --input "phone=${CV_PHONE}" \
             --input "photo=${CV_PHOTO}"
-      - uses: actions/upload-artifact@v4
+
+          typst compile --root . cover-letter/main.typ "dist/Angel_Bernardo_Cover_Letter_${{ matrix.suffix }}.pdf" \
+            --input "data=data/base-${{ matrix.lang }}.yaml" \
+            --input "email=${CV_EMAIL}" \
+            --input "phone=${CV_PHONE}" \
+            --input "photo=${CV_PHOTO}"
+
+      - name: Upload CV artifact
+        uses: actions/upload-artifact@v4
         with:
-          name: cv-${{ matrix.variant }}
-          path: dist/*.pdf
+          name: Angel_Bernardo_Fullstack_CV_${{ matrix.suffix }}
+          path: dist/Angel_Bernardo_Fullstack_CV_${{ matrix.suffix }}.pdf
+
+      - name: Upload Cover Letter artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Angel_Bernardo_Cover_Letter_${{ matrix.suffix }}
+          path: dist/Angel_Bernardo_Cover_Letter_${{ matrix.suffix }}.pdf
